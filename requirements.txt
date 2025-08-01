@@ -1,0 +1,7 @@
+langchain
+streamlit
+sentence-transformers
+pymupdf
+faiss-cpu
+transformers
+    
